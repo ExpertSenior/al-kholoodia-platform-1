@@ -14,6 +14,7 @@ import BuildPass from "./pages/BuildPass";
 import Agents from "./pages/Agents";
 import MultiplayerChallenges from "./pages/MultiplayerChallenges";
 import CollaborationRoom from "./pages/CollaborationRoom";
+import RoadmapGenerator from "./pages/RoadmapGenerator";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -30,6 +31,8 @@ function Router() {
       <Route path="/kids" component={KidsMode} />
       <Route path="/multiplayer" component={MultiplayerChallenges} />
       <Route path="/multiplayer/room/:roomCode" component={CollaborationRoom} />
+      <Route path="/roadmap" component={RoadmapGenerator} />
+      <Route path="/roadmap-generator" component={RoadmapGenerator} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

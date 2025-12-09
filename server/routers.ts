@@ -12,6 +12,7 @@ import * as taskEngine from "./taskEngine";
 import * as distributedNetwork from "./distributedNetwork";
 import * as swotAnalysis from "./swotAnalysis";
 import * as buildPassEngine from "./buildPassEngine";
+import { roadmapRouter } from "./routers/roadmapRouter";
 
 export const appRouter = router({
   system: systemRouter,
@@ -697,6 +698,9 @@ export const appRouter = router({
         return { success: true };
       }),
   }),
+
+  // Roadmap Generator
+  roadmap: roadmapRouter,
 
 });
 
